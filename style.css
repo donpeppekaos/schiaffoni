@@ -390,4 +390,23 @@ button.btn{background:transparent;color:inherit;cursor:pointer}
 .js.go [data-split] .wd{animation-play-state:running}
 @keyframes wordup{from{opacity:0;transform:translate3d(0,85%,0)}to{opacity:1;transform:none}}
 .hero [data-split] .ln+.ln{letter-spacing:0}
-@media (prefers-reduced-motion:reduce){.js [data-split] .wd{animation:none}}
+@media (prefers-reduced-motion:reduce){.js [data-split] .wd{animation:wordfade .9s ease-out backwards;animation-delay:calc(var(--w,0)*.08s);animation-play-state:paused}.js.go [data-split] .wd{animation-play-state:running}}
+@keyframes wordfade{from{opacity:0}to{opacity:1}}
+
+/* v21 banda 03 con foto di sfondo e testo sovrapposto */
+.mb.bg{background:var(--ivory);isolation:isolate}
+.mb.bg>.shot{position:absolute;inset:0;border:0;z-index:-2;height:100%}
+.mb.bg.has-bg>.shot::before,.mb.bg:has(.shot.has-art)::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,60,36,.45),rgba(20,60,36,.6));z-index:1;pointer-events:none}
+.mb.bg:has(.shot.has-art){color:var(--ivory);data-tone:dark}
+.mb.bg:has(.shot.has-art) .eyebrow{color:var(--rose)}
+.mb.bg:has(.shot.has-art) h2,.mb.bg:has(.shot.has-art) p{color:var(--ivory)}
+.mb.bg .mb-t{z-index:2}
+.mb.bg:has(.shot.has-art) .ghost{opacity:.22;color:var(--ivory)}
+.mb.bg .shot::after{z-index:2}
+
+/* v22 testi piccoli della pagina Menu: grassetto, su un solo rigo dove lo spazio lo permette */
+.ph.rs2 .lead,.mb-t p,.mcta .note{font-weight:700}
+@media (min-width:900px){
+.ph.rs2 .lead,.mcta .note,.mb.nop .mb-t p{max-width:none;white-space:nowrap}
+.mb.nop .mb-t{max-width:none;width:100%}
+}
