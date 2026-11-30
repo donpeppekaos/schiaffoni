@@ -410,3 +410,9 @@ button.btn{background:transparent;color:inherit;cursor:pointer}
 .mb-t p{font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.5;max-width:30ch}
 .mb.nop .mb-t p{max-width:48ch}
 .mcta .note{font-size:clamp(1.05rem,1.5vw,1.3rem);max-width:44ch}
+
+/* v24 telefono: testate di Menu e Contatti compatte, senza vuoto sopra il titolo */
+@media (max-width:760px){
+.ph,.ph.rs2{min-height:0;align-items:flex-start;padding:calc(var(--hh) + 2.2rem) 0 2.6rem}
+.ph h1{margin:.15em 0 .35em}
+}
