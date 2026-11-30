@@ -404,9 +404,9 @@ button.btn{background:transparent;color:inherit;cursor:pointer}
 .mb.bg:has(.shot.has-art) .ghost{opacity:.22;color:var(--ivory)}
 .mb.bg .shot::after{z-index:2}
 
-/* v22 testi piccoli della pagina Menu: grassetto, su un solo rigo dove lo spazio lo permette */
-.ph.rs2 .lead,.mb-t p,.mcta .note{font-weight:700}
-@media (min-width:900px){
-.ph.rs2 .lead,.mcta .note,.mb.nop .mb-t p{max-width:none;white-space:nowrap}
-.mb.nop .mb-t{max-width:none;width:100%}
-}
+/* v23 pagina Menu: testi piccoli non in grassetto, più grandi e visibili */
+.ph.rs2 .lead,.mb-t p,.mcta .note{font-weight:400}
+.ph.rs2 .lead{font-size:clamp(1.2rem,1.9vw,1.6rem);line-height:1.5;max-width:46ch}
+.mb-t p{font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.5;max-width:30ch}
+.mb.nop .mb-t p{max-width:48ch}
+.mcta .note{font-size:clamp(1.05rem,1.5vw,1.3rem);max-width:44ch}
